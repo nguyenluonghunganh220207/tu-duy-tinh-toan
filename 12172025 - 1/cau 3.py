@@ -1,0 +1,10 @@
+t = (3,4)
+print(t[0])
+print(t[1])
+list = [1,2,3]
+t = tuple(list)
+print(t)
+tong = sum(list)
+print('tong la : ',tong)
+tbinh = tong//len(list)
+print('trung binh : ',tbinh)
